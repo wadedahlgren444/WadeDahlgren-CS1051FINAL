@@ -1,5 +1,5 @@
 # WadeDahlgren-CS1051FINAL
-
+HERE IS MY VIDEO LINK -> https://youtu.be/Ou0DA8piMiE
 Hi, this is my README file. I hope you liked my final project. I had a ton of fun making it and I learned a lot from it.
 
 While RPG-Maker has a lot of tools to help make it easy to create an rpg, there was a couple challenges I faced. One was making a sound effect pair with the text box, 
